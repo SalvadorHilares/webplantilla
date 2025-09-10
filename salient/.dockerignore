@@ -1,0 +1,15 @@
+# Archivos de Docker
+Dockerfile
+.dockerignore
+
+# Archivos de control de versiones
+.git
+.gitignore
+
+# Archivos de documentación
+README.md
+License.txt
+
+# Archivos temporales
+*.tmp
+*.log

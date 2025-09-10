@@ -1,0 +1,18 @@
+# Comandos para construir y ejecutar el contenedor
+
+# 1. Construir la imagen
+docker build -t salient-web .
+
+# 2. Ejecutar el contenedor mapeando al puerto 8081:80
+docker run -d -p 8081:80 --name salient-container salient-web
+
+# 3. Verificar que el contenedor esté corriendo
+docker ps
+
+# 4. Acceder a la aplicación en: http://localhost:8081
+
+# Comandos adicionales útiles:
+# - Ver logs del contenedor: docker logs salient-container
+# - Detener el contenedor: docker stop salient-container
+# - Eliminar el contenedor: docker rm salient-container
+# - Eliminar la imagen: docker rmi salient-web
